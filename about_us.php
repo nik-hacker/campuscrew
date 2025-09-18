@@ -41,12 +41,12 @@
     <div class="team-container">
       <div class="member">
         <img src="./assets/images/person1.webp" alt="Team Member 1">
-        <h3>Sundaram Tiwari</h3>
+        <h3>Pawan Dubey</h3>
         <p>Lead Developer & Designer</p>
       </div>
       <div class="member">
         <img src="./assets/images/person2.webp" alt="Team Member 2">
-        <h3>Krishna Tiwari</h3>
+        <h3>Jeevanshu Soni</h3>
         <p>UI/UX Designer</p>
       </div>
       <div class="member">
